@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">SonicGen</string>
+    <string name="nav_sine">正弦波</string>
+    <string name="nav_sweep">扫频</string>
+    <string name="nav_noise">噪声</string>
+    
+    <string name="sine_freq_label">频率: %1$d Hz</string>
+    <string name="sine_play">播放正弦波</string>
+    <string name="sine_stop">停止</string>
+    
+    <string name="sweep_start_freq">起始频率 (Hz)</string>
+    <string name="sweep_end_freq">结束频率 (Hz)</string>
+    <string name="sweep_duration">时间 (秒)</string>
+    <string name="sweep_play">开始扫频</string>
+    <string name="sweep_stop">停止</string>
+    
+    <string name="noise_white">白噪声 (White Noise)</string>
+    <string name="noise_pink">粉红噪声 (Pink Noise)</string>
+    <string name="noise_play">播放噪声</string>
+    <string name="noise_stop">停止</string>
+</resources>

@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">SonicGen</string>
+    <string name="nav_sine">Sine</string>
+    <string name="nav_sweep">Sweep</string>
+    <string name="nav_noise">Noise</string>
+    
+    <string name="sine_freq_label">Frequency: %1$d Hz</string>
+    <string name="sine_play">Play Sine</string>
+    <string name="sine_stop">Stop</string>
+    
+    <string name="sweep_start_freq">Start Freq (Hz)</string>
+    <string name="sweep_end_freq">End Freq (Hz)</string>
+    <string name="sweep_duration">Duration (s)</string>
+    <string name="sweep_play">Start Sweep</string>
+    <string name="sweep_stop">Stop</string>
+    
+    <string name="noise_white">White Noise</string>
+    <string name="noise_pink">Pink Noise</string>
+    <string name="noise_play">Play Noise</string>
+    <string name="noise_stop">Stop</string>
+</resources>
