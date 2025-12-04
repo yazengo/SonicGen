@@ -1,0 +1,29 @@
+SonicGen is a professional multi-function audio signal generator app designed for audio testing and tuning.
+
+<b>Features</b>
+
+<b>Sine Wave Generator</b>
+• Frequency range: 1Hz - 20KHz full spectrum adjustment
+• Real-time control: Smooth frequency adjustment via slider
+• Quick presets: 440Hz (standard pitch), 1kHz, 5kHz, 10kHz
+
+<b>Sweep Signal</b>
+• Customizable range: Set start and end frequencies freely
+• Time control: Configurable sweep duration (seconds)
+• Linear sweep: Generates smooth linear frequency variation for system frequency response testing
+
+<b>Noise Generator</b>
+• White Noise: Random noise with uniform energy across all frequencies
+• Pink Noise: Energy decreases with frequency (1/f), flatter perception, commonly used for acoustic field testing
+
+<b>Technical Details</b>
+• Built with Kotlin and Jetpack Compose
+• Uses Android AudioTrack API for low-latency audio generation
+• Pure algorithmic waveform generation, no external audio files required
+• Material 3 Design with modern UI
+
+<b>Safety Notice</b>
+Test signals (especially high frequencies and noise) can have significant energy. Please lower device volume before playback to avoid hearing damage or equipment harm.
+
+<b>Open Source</b>
+SonicGen is open source software licensed under MIT License.

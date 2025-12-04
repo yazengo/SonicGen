@@ -8,7 +8,7 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.tunetool"
+        applicationId = "com.example.sonicgen"
         minSdk = 24
         targetSdk = 34
         versionCode = 1

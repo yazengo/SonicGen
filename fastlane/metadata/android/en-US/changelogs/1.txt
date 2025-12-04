@@ -1,0 +1,9 @@
+Initial release of SonicGen
+
+Features:
+• Sine wave generator (1Hz - 20KHz)
+• Frequency sweep with customizable parameters
+• White noise and pink noise generators
+• Real-time frequency adjustment
+• Material 3 Design UI
+• Support for English and Chinese languages
